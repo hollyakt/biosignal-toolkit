@@ -1,6 +1,6 @@
 # Biosignal Processing Toolkit
 
-![Python](https://img.shields.io/badge/Python-3.9+-blue) ![Tests](https://img.shields.io/badge/tests-passing-green) ![Coverage](https://img.shields.io/badge/coverage-94%25-brightgreen) ![License](https://img.shields.io/badge/License-MIT-yellow)
+![Python](https://img.shields.io/badge/Python-3.9+-blue) ![License](https://img.shields.io/badge/License-MIT-yellow)
 
 > A clean, well-tested Python library for preprocessing and analyzing biosignals: EEG, ECG, and accelerometer data. Designed for clinical research and wearable applications.
 
@@ -62,7 +62,7 @@ activity = accel.classify_activity(xyz_data)
 
 ## API Reference
 
-Full documentation: [biosignal-toolkit.readthedocs.io](https://biosignal-toolkit.readthedocs.io)
+The current API is documented inline below. A hosted docs site is planned.
 
 ### `biosignal.eeg.EEGProcessor`
 
